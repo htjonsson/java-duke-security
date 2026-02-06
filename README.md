@@ -1,28 +1,22 @@
 # ANT DESIGN
 https://developer.okta.com/blog/2020/09/16/ant-design-react-app
 
+# CORS
+https://spring.io/guides/gs/rest-service-cors
+
 # MONGO DB
-https://spring.io/guides/gs/accessing-data-mongodb
+https://spring.io/guides/gs/accessing-data-mongodb <br/>
+https://www.geeksforgeeks.org/springboot/spring-boot-crud-operations-using-mongodb/ <br/>
+https://medium.com/sysco-labs/spring-boot-crud-with-mongodb-postman-for-starters-54af4b934217 <br/>
+https://github.com/mongodb/sample-app-java-mflix/tree/main
+
+# SECURITY
+https://www.geeksforgeeks.org/advance-java/spring-security-role-based-authentication/ <br/>
+https://www.baeldung.com/spring-security-custom-filter <br/>
+https://docs.spring.io/spring-security/reference/servlet/authorization/architecture.html
+
+# TEST
+https://www.baeldung.com/mockito-series
 
 # VIDEO
 https://www.youtube.com/watch?v=M-iV9R3kLNA
-
-https://start.spring.io <br/>
-
-# Java
-https://www.javatpoint.com/java-tutorial <br/>
-
-# Spring Boot
-https://www.baeldung.com/spring-boot-console-app <br/>
-https://spring.io/guides/gs/accessing-data-jpa <br/>
-
-# Video
-https://www.youtube.com/watch?v=i-hoSg8iRG0 <br/>
-https://www.youtube.com/watch?v=1jzGHF8bpn0 <br/>
-
-# FORM
-https://www.geeksforgeeks.org/java-swing-simple-user-registration-form/ <br/>
-https://docs.oracle.com/javase%2Ftutorial%2F/uiswing/events/actionlistener.html <br/>
-
-# TABLE 
-https://docs.oracle.com/javase%2Ftutorial%2F/uiswing/components/table.html <br/>
