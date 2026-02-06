@@ -1,3 +1,12 @@
+# ANT DESIGN
+https://developer.okta.com/blog/2020/09/16/ant-design-react-app
+
+# MONGO DB
+https://spring.io/guides/gs/accessing-data-mongodb
+
+# VIDEO
+https://www.youtube.com/watch?v=M-iV9R3kLNA
+
 https://start.spring.io <br/>
 
 # Java
